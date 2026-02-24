@@ -11,7 +11,7 @@ import SwiftUI
 struct GeometricFigures_different_figuresApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            BuiltInShapesView()
         }
     }
 }
